@@ -18,8 +18,8 @@ INTERVAL = "1d"
 #Telegram Alert Function
 def send_telegram_message(message):
     """Sends a message to a predefined Telegram user or group."""
-    bot_token = "8382425009:AAFiVZQqyOKp7uVsHiy4ce1BkAdeaGzVvls" 
-    chat_id = "903975330"
+    bot_token = "YOUR_HTTP_API_TOKEN" 
+    chat_id = "YOUR_CHAT_ID"
     if bot_token == "YOUR_HTTP_API_TOKEN" or chat_id == "YOUR_CHAT_ID":
         print("Telegram credentials are not set. Skipping message.")
         return
